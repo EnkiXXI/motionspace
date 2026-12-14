@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Revisa animaciones de avatares: apoyos, saltos de rodilla y vibración de cabeza."><title>MotionCheck · Enki Space Studios</title><link rel="stylesheet" href="./style.css"></head>
+<body><main>
+<header><p class="brand">ENKI SPACE STUDIOS <span> / LAB 01</span></p><h1>MotionCheck<span>.</span></h1><p>Encuentra el fotograma donde algo deja de verse natural. Compara una caminata limpia con otra que tiene fallos deliberados, o abre tu propia animación.</p></header>
+<section class="controls" aria-label="Entrada y reproducción"><label>Animación propia <input id="file" type="file" accept=".json,.bvh"></label><label>Unidades BVH <select id="unit"><option value=".01">Centímetros</option><option value="1">Metros</option><option value=".001">Milímetros</option></select></label><button id="home" type="button">Demo sintética</button><button id="export" type="button">Guardar informe JSON</button></section>
+<p id="status" role="status">Preparando demo…</p>
+<section class="grid"><article><h2 id="leftTitle">A · Caminata de referencia</h2><canvas id="left" width="570" height="310" aria-label="Esqueleto de la referencia"></canvas></article><article><h2 id="rightTitle">B · Fallos introducidos</h2><canvas id="right" width="570" height="310" aria-label="Esqueleto del clip con fallos"></canvas></article></section>
+<div class="timeline"><button id="play" type="button" aria-label="Reproducir animación">Reproducir</button><label for="seek">Tiempo</label><input type="range" id="seek" min="0" value="0" step=".001"><output id="time" for="seek">0.00 s</output></div>
+<h2>Hallazgos</h2><p class="small">Selecciona un hallazgo para saltar al punto señalado. Son pistas para revisar, no un dictamen artístico.</p><ul id="events"></ul>
+<footer>Procesamiento local. No subimos tus animaciones. <a href="https://github.com/EnkiXXI/motioncheck">Código y documentación</a></footer>
+</main><script type="module" src="./viewer.mjs"></script></body></html>

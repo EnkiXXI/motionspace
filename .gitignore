@@ -1,0 +1,15 @@
+# Exclude all private inputs and outputs by default.
+*
+!/.gitignore
+!/README.md
+!/README.es.md
+!/FORMAT.md
+!/LICENSE
+!/index.html
+!/style.css
+!/engine.mjs
+!/bvh.mjs
+!/viewer.mjs
+!/cli.mjs
+!/engine.test.mjs
+!/.nojekyll
