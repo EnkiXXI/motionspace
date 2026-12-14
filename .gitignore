@@ -13,3 +13,4 @@
 !/cli.mjs
 !/engine.test.mjs
 !/.nojekyll
+!/package.json

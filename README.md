@@ -1,14 +1,14 @@
-# MotionCheck
+# MotionSpace
 
-MotionCheck flags moments worth a second look in humanoid animations: a foot that moves during contact, an abrupt knee-angle change, and rapid alternating head movement. It reports the frame, time, measured value and affected joint. It does not change your animation.
+MotionSpace ships the MotionCheck detector. It flags moments worth a second look in humanoid animations: a foot that moves during contact, an abrupt knee-angle change, and rapid alternating head movement. It reports the frame, time, measured value and affected joint. It does not change your animation.
 
-**[Open the demo](https://enkixxi.github.io/motioncheck/)** · [Leer en español](README.es.md)
+**[Open the demo](https://enkixxi.github.io/motionspace/)** · [Leer en español](README.es.md)
 
 ## Run locally
 
 No runtime dependencies. With Python, run `python -m http.server 8000 --bind 127.0.0.1` from this folder, then open `http://127.0.0.1:8000`. The built-in comparison shows two procedurally generated walks. Scrub, play, or select a finding to jump to it. Imported files are processed in your browser; the app has no upload, analytics or external runtime assets.
 
-The same checks also run with Node.js 20+:
+The same checks also run with Node.js 20+. The Node package is \`@enkixxi/motionspace\`; the downloadable tarball is attached to the [GitHub release](https://github.com/EnkiXXI/motionspace/releases/latest). After installing that tarball, run \`npx --no-install motionspace --demo\`. No npm registry publication is needed for the demo. To run from source:
 
 ```sh
 node cli.mjs --demo

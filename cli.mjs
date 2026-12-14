@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 import {readFile} from 'node:fs/promises';
 import {analyze,demo} from './engine.mjs';
 import {parseBVH} from './bvh.mjs';

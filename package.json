@@ -1,0 +1,15 @@
+{
+  "name": "@enkixxi/motionspace",
+  "version": "0.2.0",
+  "description": "Local humanoid animation review. Includes the MotionCheck detector.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Enki Space Studios",
+  "repository": {"type": "git", "url": "git+https://github.com/EnkiXXI/motionspace.git"},
+  "homepage": "https://enkixxi.github.io/motionspace/",
+  "engines": {"node": ">=20"},
+  "files": ["cli.mjs", "engine.mjs", "bvh.mjs", "FORMAT.md", "README.es.md"],
+  "exports": {".": "./engine.mjs", "./bvh": "./bvh.mjs"},
+  "bin": {"motionspace": "./cli.mjs"},
+  "scripts": {"test": "node --test"}
+}
